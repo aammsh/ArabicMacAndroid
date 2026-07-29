@@ -1,0 +1,195 @@
+type OVERLAY
+
+# Arabic (Mac) physical-keyboard layout for Android
+# Generated from Arabic (Mac) .keylayout. base = no modifier, shift = Shift.
+
+# --- Number row ---
+key GRAVE {
+    base:  '\u0640'
+}
+key 1 {
+    base:  '\u0031'
+    shift: '\u0021'
+}
+key 2 {
+    base:  '\u0032'
+    shift: '\u0040'
+}
+key 3 {
+    base:  '\u0033'
+    shift: '\u0023'
+}
+key 4 {
+    base:  '\u0034'
+    shift: '\u0024'
+}
+key 5 {
+    base:  '\u0035'
+    shift: '\u0025'
+}
+key 6 {
+    base:  '\u0036'
+    shift: '\u005E'
+}
+key 7 {
+    base:  '\u0037'
+    shift: '\u0026'
+}
+key 8 {
+    base:  '\u0038'
+    shift: '\u002A'
+}
+key 9 {
+    base:  '\u0039'
+    shift: '\u0029'
+}
+key 0 {
+    base:  '\u0030'
+    shift: '\u0028'
+}
+key MINUS {
+    base:  '\u002D'
+    shift: '\u0640'
+}
+key EQUALS {
+    base:  '\u003D'
+    shift: '\u002B'
+}
+
+# --- Top row ---
+key Q {
+    base:  '\u0636'
+    shift: '\u064E'
+}
+key W {
+    base:  '\u0635'
+    shift: '\u064B'
+}
+key E {
+    base:  '\u062B'
+    shift: '\u0650'
+}
+key R {
+    base:  '\u0642'
+    shift: '\u064D'
+}
+key T {
+    base:  '\u0641'
+    shift: '\u064F'
+}
+key Y {
+    base:  '\u063A'
+    shift: '\u064C'
+}
+key U {
+    base:  '\u0639'
+    shift: '\u0652'
+}
+key I {
+    base:  '\u0647'
+    shift: '\u0651'
+}
+key O {
+    base:  '\u062E'
+    shift: '\u005D'
+}
+key P {
+    base:  '\u062D'
+    shift: '\u005B'
+}
+key LEFT_BRACKET {
+    base:  '\u062C'
+    shift: '\u007D'
+}
+key RIGHT_BRACKET {
+    base:  '\u0629'
+    shift: '\u007B'
+}
+key BACKSLASH {
+    base:  '\u005C'
+    shift: '\u007C'
+}
+
+# --- Home row ---
+key A {
+    base:  '\u0634'
+    shift: '\u00AB'
+}
+key S {
+    base:  '\u0633'
+    shift: '\u00BB'
+}
+key D {
+    base:  '\u064A'
+    shift: '\u0649'
+}
+key F {
+    base:  '\u0628'
+}
+key G {
+    base:  '\u0644'
+}
+key H {
+    base:  '\u0627'
+    shift: '\u0622'
+}
+key J {
+    base:  '\u062A'
+}
+key K {
+    base:  '\u0646'
+    shift: '\u066C'
+}
+key L {
+    base:  '\u0645'
+    shift: '\u066B'
+}
+key SEMICOLON {
+    base:  '\u0643'
+    shift: '\u003A'
+}
+key APOSTROPHE {
+    base:  '\u061B'
+    shift: '\u0022'
+}
+
+# --- Bottom row ---
+key Z {
+    base:  '\u0638'
+    shift: '\u0027'
+}
+key X {
+    base:  '\u0637'
+}
+key C {
+    base:  '\u0630'
+    shift: '\u0626'
+}
+key V {
+    base:  '\u062F'
+    shift: '\u0621'
+}
+key B {
+    base:  '\u0632'
+    shift: '\u0623'
+}
+key N {
+    base:  '\u0631'
+    shift: '\u0625'
+}
+key M {
+    base:  '\u0648'
+    shift: '\u0624'
+}
+key COMMA {
+    base:  '\u060C'
+    shift: '\u003E'
+}
+key PERIOD {
+    base:  '\u002E'
+    shift: '\u003C'
+}
+key SLASH {
+    base:  '\u002F'
+    shift: '\u061F'
+}
