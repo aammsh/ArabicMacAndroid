@@ -1,49 +1,21 @@
-# Arabic Mac — Android External Keyboard Layout
+# Arabic Mac — تخطيط ماك العربي لأندرويد
 
-An Android app that adds an **Arabic (Mac)** physical-keyboard layout, so an
-external/Bluetooth keyboard behaves like the Arabic layout on macOS.
+تطبيق أندرويد يضيف تخطيط **Arabic Mac** للوحات المفاتيح الخارجية (بلوتوث أو USB)، فتعمل كما يعمل التخطيط العربي في macOS.
 
-The layout name shown in **Settings → System → Languages & input → Physical
-keyboard** is **Arabic Mac**, and the app itself is also named **Arabic Mac**.
+An Android app that adds the macOS Arabic layout for physical keyboards.
 
-## How it works
+## التثبيت
 
-Android lets apps ship physical-keyboard layouts as a Key Character Map
-(`.kcm`) declared via a `BroadcastReceiver` that answers
-`android.hardware.input.action.QUERY_KEYBOARD_LAYOUTS`. There is no launcher
-activity — the app only provides the layout to the system.
+1. نزّل `ArabicMac.apk` من [آخر إصدار](../../releases/latest)، واسمح بالتثبيت من مصادر غير معروفة.
+2. صِل لوحة المفاتيح.
+3. الإعدادات ← النظام ← اللغات والإدخال ← لوحة المفاتيح الفعلية ← اختر لوحتك ← **Arabic Mac**.
 
-Key files:
+نسخة ويندوز: [ArabicMacWindows](https://github.com/aammsh/ArabicMacWindows).
 
-- `app/src/main/res/raw/keyboard_layout_arabic_mac.kcm` — the layout mapping.
-- `app/src/main/res/xml/keyboard_layouts.xml` — declares the layout and its label.
-- `app/src/main/res/values/strings.xml` — the display name (`Arabic Mac`).
-- `app/src/main/AndroidManifest.xml` — registers the receiver.
+## البناء
 
-## Build
+يُبنى ملف APK تلقائيًا عبر GitHub Actions عند كل رفع إلى `main`. محليًا (Android SDK وJDK 17): `gradle :app:assembleDebug`.
 
-The APK is built automatically by GitHub Actions on every push to `main`
-(`.github/workflows/build-apk.yml`). The built APK is available:
+## الشكر
 
-- as a workflow **artifact** (`ArabicMac-apk`) on each run, and
-- as the **`latest` release** asset `ArabicMac.apk`.
-
-To build locally (Android SDK + JDK 17 required):
-
-```bash
-gradle :app:assembleDebug
-# output: app/build/outputs/apk/debug/app-debug.apk
-```
-
-## Install & use
-
-1. Install `ArabicMac.apk` (allow installing from unknown sources).
-2. Connect the external keyboard.
-3. Settings → System → Languages & input → Physical keyboard → pick your
-   keyboard → set layout to **Arabic Mac**.
-
-## Credits
-
-Generated from and compatible with the package produced by
-[ExKeyMo](https://github.com/ris58h/ExKeyMo) by ris58h. Package id:
-`ris58h.exkeymo_keyboard_layout`.
+مبني على مخرجات [ExKeyMo](https://github.com/ris58h/ExKeyMo) لـ ris58h.
