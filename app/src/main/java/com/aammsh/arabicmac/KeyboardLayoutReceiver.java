@@ -1,4 +1,4 @@
-package ris58h.exkeymo_keyboard_layout;
+package com.aammsh.arabicmac;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
