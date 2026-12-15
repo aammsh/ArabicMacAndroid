@@ -4,9 +4,11 @@
 
 An Android app that adds the macOS Arabic layout for physical keyboards.
 
+**[تنزيل ArabicMac.apk](https://github.com/aammsh/ArabicMacAndroid/releases/download/latest/ArabicMac.apk)**
+
 ## التثبيت
 
-1. نزّل `ArabicMac.apk` من [آخر إصدار](../../releases/latest)، واسمح بالتثبيت من مصادر غير معروفة.
+1. نزّل [ArabicMac.apk](https://github.com/aammsh/ArabicMacAndroid/releases/download/latest/ArabicMac.apk) مباشرة، واسمح بالتثبيت من مصادر غير معروفة. إن كانت لديك نسخة 1.x فاحذفها أولًا.
 2. صِل لوحة المفاتيح.
 3. الإعدادات ← النظام ← اللغات والإدخال ← لوحة المفاتيح الفعلية ← اختر لوحتك ← **Arabic Mac**.
 
